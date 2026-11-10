@@ -7,7 +7,7 @@
     --primary:#4361ee;
     --primary-dark:#3a56d4;
     --secondary:#f72585;
-    --dar:#121212;
+    --dark:#121212;
     --light:#f8f9fa;
     --gray:#6c757d;
     --light-gray:#e9ecef;
@@ -125,7 +125,7 @@ nav{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 4rem;
-    align-items: centre;
+    align-items: center;
 }
 .hero-text h1{
     font-family: 'Playfair Display', serif;
@@ -148,7 +148,7 @@ nav{
     padding: 0.9rem 2rem;
     border-radius:50px;
     font-weight: 600;
-    transition: var(--transiiton);
+    transition: var(--transition);
     text-transform: uppercase;
     letter-spacing: 0.5px;
     font-size: 0.9rem;
@@ -202,7 +202,7 @@ nav{
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: var(--primary);
+    box-shadow: var(--shadow-sm);
     transition: var(--transition)
 }
 .about{
