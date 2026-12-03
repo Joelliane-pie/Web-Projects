@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Skin Gourmet - Handmade Products for Healthy Skin</title>
+        <meta name="description" content="Carefully selected ingredients to address all skin needs.">
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container nav">
+                <a href="index.html" class="logo"> 
+                    <img src="pics/logo.png">
+                </a>
+                <button class="nav-toggle" aria-label="Toggle menu">&equiv;</button>
+                <nav class="nav-links">
+                    <a href="index.html" aria-current="page"> Home </a>
+                    <a href="shop.html">Shop</a>
+                    <a href="#about">About</a>
+                </nav>
+                <button class="cart-btn" data-cart-open aria-label="Open cart"> Cart <span class="badge" data-cart-count>0</span>
+                </button>
+            </div>
+        </header>   
+        
+        <main>
+            <section class="hero">
+                <div class="container hero-inner">
+                    <div class="hero-text">
+                        <p class="eyebrow">HANDMADE IN GHANA.</p>
+                        <h1> Skincare you can trust.  </h1>
+                        <p class="lead"> Unrefined, food-grade skincare handcrafted with indigenous ingredients from across Ghana. </p>
+                        <div class="hero-actions">
+                            <a href="shop.html" class="btn">Shop the collections </a>
+                            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div><strong>100%</strong><span>Raw &amp; Edible</span></div>
+                            <div><strong>0%</strong><span>Synthetics</span></div>
+                            <div><strong>Ghana</strong><span>Wild-Harvested</span></div>
+                        </div>
+                    </div>
+                    <div class="hero-art" aria-hidden="true">
+                        <div class="blob b1">
+                            <img src="pics/over.png">
+                        </div>
+                        <div class="blob b2">
+                            <img src="pics/pic1.png">
+                        </div>
+                        <div class="blob b3">
+                            <img src="pics/pic.png">
+                        </div>
+                    </div>
+                </div>
+            </section>    
+
+            <section class="perks">
+                <div class="container perks-grid">
+                    <div>
+                        <strong>Free shipping </strong><span>For two or more items</span>
+                    </div>
+                    <div><strong>Edible Skincare</strong><span>Echoing purity and authenticity</span></div>
+                    <div><strong>Sustainable Packaging</strong><span>Help us recycle</span></div>
+                </div>
+            </section>
+
+            <section class="section" id="featured">
+                <div class="container">
+                    <div class="section-head">
+                        <h2> Bestsellers</h2>
+                        <a href="shop.html" class="link">View all &rarr;</a>
+                    </div>
+                    <div class="grid" id="featured-grid"></div>
+                </div>
+            </section>
+
+            <section class="section section-alt">
+                <div class="container">
+                    <div class="section-head">
+                        <h2>Shop Now </h2>
+                    </div>
+                    <div class="category-grid">
+                        <a href="shop.html?category=Butters" class="category cat-butters">
+                            <span class="category-name">Butters</span>
+                            <span class="category-count">5 items</span>
+                        </a>
+
+                        <a href="shop.html?category=Oils" class="category cat-oils">
+                            <span class="category-name">Oils</span>
+                            <span class="category-count">5 items</span>
+                        </a>
+
+                        <a href="shop.html?category=Black%20soap" class="category cat-soap">
+                            <span class="category-name">Black Soap</span>
+                            <span class="category-count">5 items</span>
+                        </a>
+
+                        <a href="shop.html?category=Scrubs" class="category cat-scrubs">
+                            <span class="category-name">Scrubs</span>
+                            <span class="category-count">5 items</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section" id="about">
+                <div class="container about">
+                    <h2>About us</h2>
+                    <p>Skin Gourmet is a handmade skincare company rooted in Ghana. 
+                        We make Raw handmade skincare sourced from the Wild of Ghana, so Pure you can eat it.
+                    </p>
+                    <p>Every butter, black soap, scrub and oil is crafted in small batches with zero parabens, sulfates, synthetic fragrances or artificial preservatives.
+                        Scoop products with spatula provided so it lasts longer.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-contact">
+                    <p><strong>Visit Us:</strong> No. 14 Selby Gardens, Achimota, Accra, Ghana</p>
+                    <p><strong>Call / WhatsApp:</strong> <a href="tel:+233208979302">+233 (0) 20 89 79 302</a> &bull; <strong>Email:</strong> <a href="mailto:violet@skingourmetgh.com">violet@skingourmetgh.com</a></p>
+                </div>
+                <p>&copy; <span id="year"></span> Skin Gourmet. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <div class="overlay" data-cart-close></div> 
+        <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart"> 
+            <div class="cart-head"> 
+                <h2>Your cart</h2> 
+                <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button> 
+            </div> 
+            <ul class="cart-items" id="cart-items"></ul> 
+            <div class="cart-foot"> 
+                <div class="cart-total"><span>Total</span><strong id="cart-total">GHS 0.00</strong></div> 
+                <button class="btn btn-block" data-checkout>Checkout</button> 
+            </div> 
+        </aside>
+
+        <script src="js/products.js"></script> 
+        <script src="js/cart.js"></script>
+        <script src="js/home.js"></script>
+
+    </body>
+</html>
