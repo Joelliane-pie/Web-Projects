@@ -1,6 +1,6 @@
 const PRODUCTS = [
     {id: 1, name: "Raw Shea Butter (350g)", category: "Butters", price: 230, image: "pics/shea-butter.png", hue: 24, featured:false, description: "Deeply moisturizes dry skin, softens rough patches, and restores elasticity."},
-    {id: 2, name: "Cocoa & Shea Butter (100g)", category:"Butters", price: 230, image: "pics/cocoa-shea-butter.png", hue: 45, featured:false, description:"Rich in antioxidants; nourishes dull skin and helps fade uneven tone."},
+    {id: 2, name: "Cocoa & Shea Butter (100g)", category:"Butters", price: 230, image: "pics/Cocoa-shea-butter.png", hue: 45, featured:false, description:"Rich in antioxidants; nourishes dull skin and helps fade uneven tone."},
     {id: 3, name: "Raw Mint Butter (100g)", category: "Butters", price: 150, image: "pics/Raw-Mint-Butter.png", hue: 38, featured: false, description: "Cools and Soothes tired skin while locking in long-lasting hydration."},
     {id: 4, name: "Coconut & Shea Butter (100g)", category: "Butters", price: 170, image: "pics/coconut-and-shea-butter.png", hue: 330, featured: true, description: "Brightens complexion and refreshes skin with natural citrus extracts."},
     {id: 5, name: "Palm Kernel & Shea Butter (100g)", category: "Butters", price: 230, image: "pics/Palm-kernel-butter.png", hue: 190, featured: false, description: "Calms irritated, blemish-prone skin with natural antibacterial protection."},
