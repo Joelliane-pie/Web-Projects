@@ -8,13 +8,13 @@ const PRODUCTS = [
     {id: 6, name: "Baobab Oil (250ml)", category:"Oils", price: 200, image: "pics/baobab-oil.png", hue: 140, featured: true, description:"Lightweight, fast-absorbing oil rich in omega fatty acids for face and hair."},
     {id: 7, name: "Moringa Oil (50ml)", category:"Oils", price: 200, image: "pics/moringa oil.png", hue: 32, featured: false, description:"Rejuvenates dry skin, strengthens hair strands, and boosts natural radiance."},
     {id: 8, name: "Neem Oil (250ml)", category: "Oils", price: 170, image: "pics/Neem-oil.png", hue: 260, featured: false, description: "Targetted botanical oil that calms scalp irritation and problem skin areas."},
-    {id: 9, name: "Coconut Oil (500ml)", category: "Oils", price: 230, image: "pics/coconut-oil.png", hue: 90, featured: false, description: "Multi-purpose hydrating oil for body moisturizing, hahir sealing, and makeup removal."},
+    {id: 9, name: "Coconut Oil (500ml)", category: "Oils", price: 230, image: "pics/coconut-oil.png", hue: 90, featured: false, description: "Multi-purpose hydrating oil for body moisturizing, hair sealing, and makeup removal."},
     {id: 10, name: "Vanilla & Shea Oil (250ml)", category: "Oils", price: 270, image: "pics/vanilla-shea-oil.png", hue: 10, featured: true, description: "Gentle, soothing oil ideal for sensitive skin and everyday lightweight moisture."},
 
     {id: 11, name: "Lemongrass Black Soap (500ml)", category:"Black soap", price: 180, image: "pics/lemongrass blacksoap.png", hue: 210, featured: true, description:"Gently cleanses pores, balances excess oil, and leaves a fresh citrus scent."},
     {id: 12, name: "Raw Coffee & Mint Black Soap (250g)", category: "Black soap", price: 200, image: "pics/raw-coffee-soap.png", hue: 16, featured: false, description: "Traditional deep cleanser that clears breakouts without stripping moisture."},
     {id: 13, name: "Baobab Black Soap (500ml)", category: "Black soap", price: 180, image: "pics/baobab-soap.png", hue: 50, featured: true, description: "Packed with vitamins to detoxify skin and support a healthy glow."},
-    {id: 14, name: "Tea Tree Black Soap (500ml)", category: "Black soap", price: 180, image: "pics/tea-tree-soap.png", hue: 110, featured: false, description: "Purifies acne-prone skin and helps soothe minor slin blemishes."},
+    {id: 14, name: "Tea Tree Black Soap (500ml)", category: "Black soap", price: 180, image: "pics/tea-tree-soap.png", hue: 110, featured: false, description: "Purifies acne-prone skin and helps soothe minor skin blemishes."},
     {id: 15, name: "African Bar Soap (250g)", category: "Black soap", price: 170, image: "pics/african-bar-soap.png", hue: 210, featured: false, description: "Solid daily cleansing bar ideal for gentle face and full-body washing."},
 
     {id: 16, name: "Baobab Sugar Scrub (170g)", category:"Scrubs", price: 120, image: "pics/Baobab-Scrub.png", hue: 10, featured:false, description:"Buffs away dead skin cells with raw sugar and nutrient-rich baobab powder."},
@@ -27,7 +27,7 @@ const PRODUCTS = [
 const CATEGORIES = [...new Set(PRODUCTS.map(p => p.category))];
 
 function formatPrice(n) { 
-    return "GHS" + n.toFixed(2);
+    return "GHS " + n.toFixed(2);
 }
 
 function productMedia(p) {
