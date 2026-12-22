@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rooms — Bribong Suites</title>
+        <meta name="description" content="Explore our variety of rooms and suites.">
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container nav">
+                <a href="index.html" class="logo">
+                    <img src="pics/logob.png" alt="Bribong Suites">
+                </a>
+                <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+                <nav class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="rooms.html" aria-current="page">Rooms</a>
+                </nav>
+                <a class="btn booking-btn" href="#bookingForm">Book Now</a>
+            </div>
+        </header>
+
+        <main>
+            <section class="page-head">
+                <div class="container">
+                    <h1>Our Rooms</h1>
+                    <p class="lead">Discover the perfect space for your stay.</p>
+                </div>
+            </section>
+
+            <section class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image-wrap">
+                        <img src="pics/standroom.png" alt="Furnished Apartment">
+                        <span class="price-badge">GHS 1,000 / night</span>
+                    </div>
+
+                    <div class="room-info">
+                        <h3>Furnished Apartment</h3>
+                        <p class="room-specs">2 Guests &bull; 1 King Bed &bull; En-suite Bath</p>
+                        <p class="room-desc">
+                            A comfortable and stylish space with modern amenities, perfect for solo travelers or couples.
+                            Complimentary breakfast included. Enjoy a cozy living area, fully equipped kitchen, and a private balcony with scenic views.
+                        </p>
+                        <a href="#bookingForm" class="room-book-btn">Book This Room</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container">
+                <form id="bookingForm" class="quick-book-form">
+                    <h3>Request Your Stay</h3>
+                    <p style="font-size: 13px; color: #555;">
+                        Select your dates and we'll confirm availability and payment details on WhatsApp.
+                    </p>
+
+                    <label>
+                        Room Type
+                        <select id="roomType">
+                            <option value="Furnished Apartment">Furnished Apartment</option>
+                            <option value="Deluxe Room">Deluxe Room</option>
+                            <option value="Standard Room">Standard Room</option>
+                        </select>
+                    </label>
+
+                    <div class="date-row">
+                        <label>
+                            Check-in
+                            <input type="date" id="checkIn" required>
+                        </label>
+                        <label>
+                            Check-out
+                            <input type="date" id="checkOut" required>
+                        </label>
+                    </div>
+
+                    <label>
+                        Guests
+                        <input type="number" id="guestCount" min="1" max="10" value="2" required>
+                    </label>
+
+                    <button type="submit" class="btn booking-btn">
+                        Check Availability on WhatsApp
+                    </button>
+                </form>
+            </section>
+        </main>
+
+       <footer class="site-footer" id="contact">
+            <div class="footer-container">
+                <div class="footer-block">
+                <h3>For More Info, Contact Us</h3>
+                <p>
+                    Email:
+                    <a href="mailto:info@demoaccommodations.com">info@demoaccommodations.com</a>
+                </p>
+                <p>
+                    Phone:
+                    <a href="tel:+233272247672">+233 272247672</a>
+                </p>
+                <p>
+                    WhatsApp:
+                    <a href="https://wa.me/233272247672" target="_blank">Chat with us on WhatsApp</a>
+                </p>
+                </div>
+
+                <div class="footer-block">
+                    <h3>Location</h3>
+                    <p>Obosomase, Next to Aburi</p>
+                    <a href="https://goo.gl/maps/cHuzrM6aaDfx5MXaA" target="_blank">
+                        Click here for directions
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bribong Suites. All rights reserved.</p>
+            </div>
+        </footer>
+        <script src="js/script.js"></script>
+    </body>
+</html>
